@@ -27,7 +27,7 @@ npx skills add wu529778790/shenzjd-skills -s docker-build-deploy -y
 | 🪝 **git-hooks-setup** | 一键配置 husky/lefthook + commitlint | `/git-hooks-setup` |
 | 🔒 **dependency-audit** | CVE 漏洞 + 过时依赖 + License 合规 | `/dependency-audit` |
 | 🖼️ **github-figure-bed** | 一键初始化 GitHub 图床，登录即用、上传秒得 CDN 链接 | `/github-figure-bed setup` |
-| 🎨 **freeimg-z-image** | 免费 AI 图片生成（z-image-turbo，每天约 100 张 2K 免费额度）：对话里一句话直接出图 | 「用 freeimg-z-image 生成一张××图」 |
+| 🎨 **freeimg-z-image** | 免费 AI 图片生成（FLUX.2-klein-4B，每天约 100 张免费体验额度，默认 1536×1024，只出无文字底图）：对话里一句话直接出图 | 「用 freeimg-z-image 生成一张××图」 |
 | ⚡ **freeimg-hunyuan** | 腾讯混元 3.0 生图，**免费 10 万张额度**（微信「小程序成长计划」激励资源包）：文生图 + 垫图 | 「用混元生成一张××图」 |
 | 📦 **video-cover-packager** | 把一期视频素材包装成完整发布方案：封面标题、平台标题、标签、描述、封面创意方向 | `/video-cover-packager` |
 
@@ -42,7 +42,7 @@ npx skills add wu529778790/shenzjd-skills -s docker-build-deploy -y
   ↓
 素材 → GitHub 图床 → CDN 链接
   ↓
-灵感 → freeimg-z-image AI 生成 → 2K 图片
+灵感 → freeimg-z-image AI 生成 → 图片底图
                                       ↘
         微信生态 → freeimg-hunyuan 混元生图（免费 10 万张，文生图 + 垫图）
 ```
@@ -62,7 +62,7 @@ npx skills add wu529778790/shenzjd-skills -s video-cover-packager -y
 
 > 🖼️ **github-figure-bed** 配套网页端：[img.shenzjd.com](https://img.shenzjd.com) —— 同一个图床仓库的可视化管理后台（拖拽上传 / 压缩水印 / 图片管理 / CDN 设置），AI 技能与网页端共用一份配置，搭配使用体验最佳。
 
-> 🎨 **freeimg-z-image** 配套网页端：[freeimg.shenzjd.com](https://freeimg.shenzjd.com) —— 免费 AI 图片生成站，内置 18000+ 提示词库与 12 种预设风格（公众号/小红书封面、海报、3D 卡通等），支持历史记录与图床上传。AI 技能与网页端共用同一枚免费令牌。
+> 🎨 **freeimg-z-image** 配套网页端：[freeimg.shenzjd.com](https://freeimg.shenzjd.com) —— 免费 AI 图片生成站，内置 18000+ 提示词库与 12 种预设风格（公众号/小红书封面、海报、3D 卡通等），支持历史记录与图床上传。AI 技能与网页端共用同一枚免费体验令牌。
 
 > ⚡ **freeimg-hunyuan** 配套网页端：[freeimg.shenzjd.com/hunyuan](https://freeimg.shenzjd.com/hunyuan) —— 混元可视化工作台（文生图 + 垫图），页面内置**领取免费资源包到出图的完整图文教程**：微信「小程序成长计划」激励资源包 **10 万张 AI 生图 + 10 亿 Token** 免费领（6 个月有效），与 AI 技能共用同一套凭据。
 

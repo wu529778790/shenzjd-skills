@@ -84,6 +84,35 @@ else
   echo "  ❌ --width 500 应被拒绝(8 的倍数), 实际: $out"
   exit 1
 fi
+out="$(GITEE_AI_API_KEY=fake node "$SKILL_DIR/scripts/generate.mjs" --prompt x --height 864 2>&1 || true)"
+if echo "$out" | grep -q "1024~2048"; then
+  echo "  ✅ 尺寸超出 1024~2048 时拒绝"
+else
+  echo "  ❌ --height 864 应被拒绝(1024~2048), 实际: $out"
+  exit 1
+fi
+
+# 5. 模型与请求参数回归: 切到 FLUX.2-klein-4B, 不传 size / num_inference_steps / X-Trial-Enabled
+echo ""
+echo "📋 Test 5: FLUX.2-klein-4B 请求回归"
+if grep -q "FLUX.2-klein-4B" "$SKILL_DIR/scripts/generate.mjs"; then
+  echo "  ✅ 模型为 FLUX.2-klein-4B"
+else
+  echo "  ❌ 脚本未使用 FLUX.2-klein-4B"
+  exit 1
+fi
+if grep -v '^[[:space:]]*//' "$SKILL_DIR/scripts/generate.mjs" | grep -Eq "num_inference_steps|X-Trial-Enabled"; then
+  echo "  ❌ 不应再传 num_inference_steps / X-Trial-Enabled"
+  exit 1
+else
+  echo "  ✅ 未传 num_inference_steps / X-Trial-Enabled"
+fi
+if grep -q "width" "$SKILL_DIR/scripts/generate.mjs" && grep -q "height" "$SKILL_DIR/scripts/generate.mjs"; then
+  echo "  ✅ 使用 width/height 传参"
+else
+  echo "  ❌ 缺少 width/height 传参"
+  exit 1
+fi
 
 echo ""
 echo "✅ freeimg-z-image 全部测试通过"

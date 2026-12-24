@@ -1,10 +1,11 @@
 # 🖼️ freeimg-z-image
 
-免费 AI 图片生成 skill —— 一句话提示词，直接在 AI 对话里出 2K 高清图。
+免费 AI 图片生成 skill —— 一句话提示词，直接在 AI 对话里出图（无文字底图）。
 
-- **模型**：[Gitee AI](https://ai.gitee.com) Serverless API 的 `z-image-turbo`（8 步极速生成）
-- **费用**：免费令牌，每天约 100 张 2K 额度
+- **模型**：[Gitee AI](https://ai.gitee.com) Serverless API 的 `FLUX.2-klein-4B`（约 10~14 秒出图，默认 1536×1024，宽高 1024~2048）
+- **费用**：免费体验令牌，每天约 100 张额度（付费令牌配额为 0 会返回 402）
 - **网页版**：[freeimg.shenzjd.com](https://freeimg.shenzjd.com) —— 18000+ 提示词库、12 种预设风格、7 种尺寸、历史记录与图床上传
+- **只出底图**：新模型画面内中文标题会乱码，默认负向词禁文字；需要标题请后期叠加
 
 ## 安装
 

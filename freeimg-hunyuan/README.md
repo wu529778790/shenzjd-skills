@@ -32,4 +32,4 @@ npx skills add wu529778790/shenzjd-skills -s freeimg-hunyuan -y
 
 > 💡 卡在哪一步？打开 [freeimg.shenzjd.com/hunyuan](https://freeimg.shenzjd.com/hunyuan) 看图文教程，网页版和本 skill 共用同一套凭据。
 >
-> 🎁 只想零配置直接出图？用同仓库的 `freeimg-z-image` skill（z-image-turbo，免注册免领取）。
+> 🎁 只想零配置直接出图？用同仓库的 `freeimg-z-image` skill（FLUX.2-klein-4B，免注册免领取）。
